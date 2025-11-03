@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ livro.titulo }}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f9f9f9; }
+        .livro { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); max-width: 600px; margin: auto; }
+        img { border-radius: 4px; margin-top: 10px; max-width: 100%; }
+        a { color: #007BFF; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="livro">
+        <h1>{{ livro.titulo }}</h1>
+        <p><strong>Autor:</strong> {{ livro.autor }}</p>
+        <p><strong>Editora:</strong> {{ livro.editora }}</p>
+        <p><strong>Data de publicação:</strong> {{ livro.data_publicacao }}</p>
+        {% if livro.capa %}
+            <img src="{{ livro.capa.url }}" alt="{{ livro.titulo }}">
+        {% endif %}
+        <p>
+            <a href="{% url 'livro_editar' livro.id %}">✏️ Editar</a> |
+            <a href="{% url 'livro_remover' livro.id %}">🗑️ Remover</a> |
+            <a href="{% url 'livro_listar' %}">← Voltar</a>
+        </p>
+    </div>
+</body>
+</html>

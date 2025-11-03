@@ -1,0 +1,21 @@
+Biblioteca 📚
+Este é um sistema web desenvolvido com Django que permite o cadastro, listagem, edição, visualização e remoção de livros. O projeto utiliza Class-Based Views (CBV) e Function-Based Views (FBV) para organizar as funcionalidades de forma eficiente e reutilizável.
+
+📌 Rotas principais
+/ Página inicial da biblioteca com um resumo e link para a lista de livros.
+
+/livros/livro/listar/ Lista todos os livros cadastrados no sistema.
+
+/livros/livro/criar/ Formulário para cadastrar um novo livro.
+
+/livros/livro/editar/<id>/ Formulário para editar os dados de um livro existente.
+
+/livros/livro/remover/<id>/ Confirmação e remoção de um livro do sistema.
+
+/livros/livro/<id>/ Página de detalhes com informações completas sobre o livro.
+
+![Página inicial](prints/index.png)
+![Lista de livros](prints/lista_livros.png)
+![Formulário de livro](prints/formulario_livro.png)
+![Detalhes do livro](prints/detalhe.png)
+![Edição](prints/editar.png)
